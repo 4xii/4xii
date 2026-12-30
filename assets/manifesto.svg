@@ -1,0 +1,108 @@
+<svg width="900" height="292" viewBox="0 0 900 292" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="whoami.config.ts">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="900" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080d" />
+      <stop offset="100%" stop-color="#0c101b" />
+    </linearGradient>
+    <linearGradient id="topScan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="vScan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.045" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="winClip">
+      <rect x="0.5" y="0.5" width="899" height="291" rx="16" />
+    </clipPath>
+    <style>
+      .code {
+        font-family: 'SF Mono', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, monospace;
+        font-size: 13.5px;
+      }
+      .ln { fill: #475569; font-size: 12px; }
+      .kw { fill: #c4b5fd; }
+      .id { fill: #67e8f9; }
+      .prop { fill: #93c5fd; }
+      .str { fill: #86efac; }
+      .punc { fill: #94a3b8; }
+      .cmt { fill: #64748b; font-style: italic; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <rect width="900" height="292" fill="url(#winBg)" />
+
+    <!-- Subtle vertical scan sheen -->
+    <rect x="0" y="-80" width="900" height="80" fill="url(#vScan)">
+      <animate attributeName="y" values="-80;340" dur="7s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Titlebar -->
+    <rect x="0" y="0" width="900" height="40" fill="rgba(15, 23, 42, 0.78)" />
+    <line x1="0" y1="40" x2="900" y2="40" stroke="rgba(148, 163, 184, 0.14)" stroke-width="1" />
+
+    <!-- Top luminous scanner line -->
+    <rect x="-260" y="0" width="260" height="1.5" fill="url(#topScan)">
+      <animate attributeName="x" values="-260;1160" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Window Dots -->
+    <circle cx="24" cy="20" r="5" fill="#fb7185" opacity="0.85" />
+    <circle cx="42" cy="20" r="5" fill="#fbbf24" opacity="0.85" />
+    <circle cx="60" cy="20" r="5" fill="#34d399" opacity="0.85" />
+
+    <text x="450" y="24" text-anchor="middle" class="code" font-size="11.5" fill="#94a3b8" letter-spacing="0.4">whoami.config.ts</text>
+
+    <!-- Status badge -->
+    <circle cx="816" cy="20" r="3.5" fill="#34d399" class="pulse" />
+    <text x="826" y="24" class="code" font-size="10.5" letter-spacing="1.2" fill="#6ee7b7">LIVE</text>
+
+    <!-- Code Lines -->
+    <g transform="translate(30, 72)" class="code">
+      <text x="0" y="0" class="ln">01</text>
+      <text x="34" y="0"><tspan class="kw">export const</tspan> <tspan class="id">fourxi</tspan> <tspan class="punc">=</tspan> <tspan class="punc">{</tspan></text>
+
+      <text x="0" y="24" class="ln">02</text>
+      <text x="54" y="24"><tspan class="prop">role</tspan><tspan class="punc">:</tspan> <tspan class="punc">[</tspan><tspan class="str">"Full-Stack Agent Builder"</tspan><tspan class="punc">,</tspan> <tspan class="str">"Product Designer"</tspan><tspan class="punc">],</tspan></text>
+
+      <text x="0" y="48" class="ln">03</text>
+      <text x="54" y="48"><tspan class="prop">craft</tspan><tspan class="punc">:</tspan> <tspan class="str">"turning vague ideas into crisp Bounded Contexts"</tspan><tspan class="punc">,</tspan></text>
+
+      <text x="0" y="72" class="ln">04</text>
+
+      <text x="0" y="96" class="ln">05</text>
+      <text x="54" y="96"><tspan class="prop">rules</tspan><tspan class="punc">:</tspan> <tspan class="punc">[</tspan></text>
+
+      <text x="0" y="120" class="ln">06</text>
+      <text x="74" y="120"><tspan class="str">"good architecture outlives every hype cycle"</tspan><tspan class="punc">,</tspan></text>
+
+      <text x="0" y="144" class="ln">07</text>
+      <text x="74" y="144"><tspan class="str">"if a UI needs a manual, the domain model is wrong"</tspan><tspan class="punc">,</tspan></text>
+
+      <text x="0" y="168" class="ln">08</text>
+      <text x="74" y="168"><tspan class="str">"never let spaghetti domains sneak past review"</tspan><tspan class="punc">,</tspan></text>
+
+      <text x="0" y="192" class="ln">09</text>
+      <text x="54" y="192"><tspan class="punc">],</tspan> <tspan class="cmt">// non-negotiable</tspan></text>
+
+      <text x="0" y="216" class="ln">10</text>
+      <text x="34" y="216"><tspan class="punc">}</tspan> <tspan class="kw">as const</tspan><tspan class="punc">;</tspan></text>
+      <rect x="134" y="203" width="7.5" height="16" rx="1" fill="#22d3ee" class="blink" />
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="291" rx="16" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1" />
+</svg>
