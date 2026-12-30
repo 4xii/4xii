@@ -1,10 +1,38 @@
-<h1 align="center"> Hello There 👋 </h1>
+<div align="left">
 
+# 4xi
 
-* 4xi
-  
-## :computer:
+**Product Engineer · Shenzhen, China**
 
-<img align="" height="137px" src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2F5b0988e595225.cdn.sohucs.com%2Fimages%2F20180111%2F171f967bccff42bf9017a6db45392df5.jpeg&refer=http%3A%2F%2F5b0988e595225.cdn.sohucs.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=jpeg?sec=1617927436&t=a981fcfaba2e6485d867a09059384c8f" /><img align="" height="137px" src="https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=631650409,808564217&fm=26&gp=0.jpg" /><img align="" height="137px" src="https://ss1.bdstatic.com/70cFuXSh_Q1YnxGkpoWK1HF6hhy/it/u=2011552937,2035130412&fm=26&gp=0.jpg" />
+Building interactive 3D web experiences, frontend architecture, and TypeScript developer tools.
 
+</div>
 
+---
+
+### Selected Work
+
+| Project | Description |
+| :--- | :--- |
+| **[MobiStage](https://github.com/4xii/mobistage)** | Open-source interactive 3D phone & foldable preview engine (`@mobistage/3d`) with a decoupled Studio workbench. |
+| **[cronverter](https://github.com/4xii/cronverter)** | Bidirectional converter between cron expressions and structured JSON. |
+| **[constant-sage](https://github.com/4xii/constant-sage)** | Type-safe data structure generator driven by constant dictionaries. |
+
+---
+
+### Stack
+
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white" />
+  <img alt="Vue" src="https://img.shields.io/badge/Vue.js-18181b?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-18181b?style=flat-square&logo=threedotjs&logoColor=white" />
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
+
+---
+
+### Contact
+
+<sub>Email: <a href="mailto:975795875@qq.com">975795875@qq.com</a> &nbsp;·&nbsp; WeChat: <code>zsxin000</code></sub>
