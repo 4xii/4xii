@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="4xi — Interactive 3D & Frontend Architecture" width="100%" />
+<img src="./assets/hero.svg" alt="4xi — Full-Stack Agent Builder & Product Designer" width="100%" />
 
 <br />
 
-<img src="./assets/stack.svg" alt="Tech Stack" width="100%" />
+<img src="./assets/manifesto.svg" alt="whoami.config.ts" width="100%" />
 
 <br />
 
